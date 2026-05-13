@@ -1,0 +1,10 @@
+# TUCam Camera Control App
+# Install: pip install -r requirements.txt
+
+PyQt5>=5.15
+numpy>=1.24
+opencv-python-headless>=4.8
+pillow>=10.0
+
+# Optional (better 16-bit TIFF support):
+# imageio>=2.30
